@@ -81,7 +81,7 @@ const far = `
                 </div>
                 <div class="nigger" id="balls-5">
                     <img src="david.jpg" alt="David Khatchadourian">
-                    <p>Kilis' new toy.</p>
+                    <p>Kilis' (<s>new</s>) old toy.</p>
                 </div>
             </div>
             <div class="main-div">
